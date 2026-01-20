@@ -3,7 +3,7 @@
 The LiveClick Lunar extension adds feed reading and notifications to Live Bookmarks.
 
 #### Supports
- * Pale Moon [33.0 - 33.*]
+ * Pale Moon [34.0 - 34.*]
 
 ## Building
 Simply download the contents of the repository and pack the contents (sans git data) into a .zip file. Then, rename the file to .xpi and drag into the browser.
