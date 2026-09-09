@@ -3,13 +3,13 @@
  <Description about="urn:mozilla:install-manifest">
   <em:name>LiveClick Lunar</em:name>
   <em:id>{7A86970F-5198-5370-9FCB-0EE0150876F7}</em:id>
-  <em:version>34.0</em:version>
+  <em:version>35.0</em:version>
   <em:type>2</em:type>
   <em:targetApplication>
    <Description>
     <em:id>{8de7fcbb-c55c-4fbe-bfc5-fc555c87dbc4}</em:id>
-    <em:minVersion>34.0</em:minVersion>
-    <em:maxVersion>34.*</em:maxVersion>
+    <em:minVersion>31.0</em:minVersion>
+    <em:maxVersion>35.*</em:maxVersion>
    </Description>
   </em:targetApplication>
   <em:description>Adds feed reading and notifications to Live Bookmarks.</em:description>
